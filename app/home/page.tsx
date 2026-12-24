@@ -51,7 +51,7 @@ export default function HomePage() {
                   <div className="flex items-center justify-center space-x-3">
                     <Mail className="w-5 h-5 text-gray-400" />
                     <a 
-                      href="mailto:dakshsachdeva0026@gmail.com" 
+                      href="mailto:ronitrahul23@gmail.com" 
                       className="text-cyan-400 hover:text-cyan-300 transition-colors text-lg font-semibold"
                     >
                       ronitrahul23@gmail.com
