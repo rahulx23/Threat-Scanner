@@ -51,6 +51,6 @@ Rahul — ronitrahul23@gmail.com
 
 ```bash
 git clone https://github.com/rahulx23/Threat-Scanner.git
-cd Threat-Scan
+cd Threat-Scanner
 npm install
 npm run dev
