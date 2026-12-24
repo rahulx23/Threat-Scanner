@@ -4,9 +4,9 @@ import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
   apiKey: "AIzaSyAcoHwrb0S0Fb4TIk5_FtaeCIBTahK0miU",
-  authDomain: "threatscan-ef57c.firebaseapp.com",
-  projectId: "threatscan-ef57c",
-  storageBucket: "threatscan-ef57c.firebasestorage.app",
+  authDomain: "threatscanner-ef57c.firebaseapp.com",
+  projectId: "threatscanner-ef57c",
+  storageBucket: "threatscanner-ef57c.firebasestorage.app",
   messagingSenderId: "810607960494",
   appId: "1:810607960494:web:3d6a16f973c33ae3e0a83f"
 };
