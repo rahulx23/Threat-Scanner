@@ -54,7 +54,7 @@ export default function HomePage() {
                       href="mailto:dakshsachdeva0026@gmail.com" 
                       className="text-cyan-400 hover:text-cyan-300 transition-colors text-lg font-semibold"
                     >
-                      dakshsachdeva0026@gmail.com
+                      ronitrahul23@gmail.com
                     </a>
                   </div>
                 </div>
