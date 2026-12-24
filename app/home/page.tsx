@@ -46,7 +46,7 @@ export default function HomePage() {
               <CardContent>
                 <div className="space-y-4 text-center">
                   <div className="flex items-center justify-center space-x-3">
-                    <span className="text-gray-300 font-bold text-xl">Daksh</span>
+                    <span className="text-gray-300 font-bold text-xl">rahul</span>
                   </div>
                   <div className="flex items-center justify-center space-x-3">
                     <Mail className="w-5 h-5 text-gray-400" />
