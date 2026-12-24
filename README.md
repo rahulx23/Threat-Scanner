@@ -43,14 +43,14 @@
 ---
 
 ## 🙋‍♀️ Built By
-Daksh — dakshsachdeva0026@gmail.com
+Rahul — ronitrahul23@gmail.com
 
 ---
 
 ### Installation
 
 ```bash
-git clone https://github.com/daksbhai/Threat-Scan.git
+git clone https://github.com/rahulx23/Threat-Scanner.git
 cd Threat-Scan
 npm install
 npm run dev
